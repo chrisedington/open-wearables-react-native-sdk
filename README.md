@@ -250,16 +250,19 @@ authSub.remove();
 The following health data type identifiers can be passed to `requestAuthorization`:
 
 **Activity & Mobility**
-`steps`, `distanceWalkingRunning`, `distanceCycling`, `flightsClimbed`, `walkingSpeed`, `walkingStepLength`, `walkingAsymmetryPercentage`, `walkingDoubleSupportPercentage`, `sixMinuteWalkTestDistance`, `activeEnergy`, `basalEnergy`
+`steps`, `distanceWalkingRunning`, `distanceCycling`, `flightsClimbed`, `walkingSpeed`, `walkingStepLength`, `walkingAsymmetryPercentage`, `walkingDoubleSupportPercentage`, `sixMinuteWalkTestDistance`, `activeEnergy`, `basalEnergy`, `appleStandTime`, `appleExerciseTime`, `appleMoveTime`, `physicalEffort`
 
 **Heart & Cardiovascular**
-`heartRate`, `restingHeartRate`, `heartRateVariabilitySDNN`, `vo2Max`, `oxygenSaturation`, `respiratoryRate`
+`heartRate`, `restingHeartRate`, `heartRateVariabilitySDNN`, `heartRateRecoveryOneMinute`, `walkingHeartRateAverage`, `vo2Max`, `oxygenSaturation`, `respiratoryRate`
 
 **Body Measurements**
-`bodyMass`, `height`, `bmi`, `bodyFatPercentage`, `leanBodyMass`, `waistCircumference`, `bodyTemperature`
+`bodyMass`, `height`, `bmi`, `bodyFatPercentage`, `leanBodyMass`, `waistCircumference`, `bodyTemperature`, `appleSleepingWristTemperature`
 
 **Blood & Metabolic**
-`bloodGlucose`, `insulinDelivery`, `bloodPressureSystolic`, `bloodPressureDiastolic`, `bloodPressure`
+`bloodGlucose`, `insulinDelivery`, `bloodPressureSystolic`, `bloodPressureDiastolic`, `bloodPressure`, `bloodAlcoholContent`, `peripheralPerfusionIndex`, `forcedVitalCapacity`, `forcedExpiratoryVolume1`, `peakExpiratoryFlowRate`, `basalBodyTemperature`, `appleSleepingBreathingDisturbances`
+
+**Behavioral & Environmental**
+`numberOfTimesFallen`, `inhalerUsage`, `numberOfAlcoholicBeverages`, `electrodermalActivity`, `uvExposure`, `pushCount`, `atrialFibrillationBurden`, `underwaterDepth`, `waterTemperature`, `environmentalAudioExposure`, `headphoneAudioExposure`, `environmentalSoundReduction`, `timeInDaylight`
 
 **Sleep & Mindfulness**
 `sleep`, `mindfulSession`
@@ -271,7 +274,7 @@ The following health data type identifiers can be passed to `requestAuthorizatio
 `dietaryEnergyConsumed`, `dietaryCarbohydrates`, `dietaryProtein`, `dietaryFatTotal`, `dietaryWater`
 
 **Workout**
-`workout`
+`workout`, `distanceSwimming`, `distanceDownhillSnowSports`, `distancePaddleSports`, `distanceRowing`, `distanceSkatingSports`, `distanceWheelchair`, `distanceCrossCountrySkiing`, `appleWalkingSteadiness`, `stairDescentSpeed`, `stairAscentSpeed`, `runningPower`, `runningSpeed`, `runningVerticalOscillation`, `runningGroundContactTime`, `runningStrideLength`, `swimmingStrokeCount`, `cyclingCadence`, `cyclingFunctionalThresholdPower`, `cyclingPower`, `cyclingSpeed`, `crossCountrySkiingSpeed`, `paddleSportsSpeed`, `rowingSpeed`, `nikeFuel`, `workoutEffortScore`, `estimatedWorkoutEffortScore`
 
 **Aliases**
 `restingEnergy`, `bloodOxygen`
